@@ -1,0 +1,15 @@
+# 網站整體設定：大福可以改標題、說明、每週名稱與慢速倍率。
+title: Japanlearn
+subtitle: 30 天，每天 15 分鐘，開口說日文
+goal: 30 天旅遊求生口說（A1 前段）：聽懂日常句、說出高頻實戰句
+daily_minutes: 15
+slow_rate: 0.8
+weeks:
+  - week: 1
+    title: 發音拍數、生存萬用詞與基本互動
+  - week: 2
+    title: 核心句型與高頻生活場景
+  - week: 3
+    title: 動詞變化骨架與時間軸表達
+  - week: 4
+    title: 口語縮音、語氣詞與真實對話流

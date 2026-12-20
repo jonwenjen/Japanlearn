@@ -1,0 +1,33 @@
+# Day 9｜客製需求與飲食忌口溝通
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 9
+week: 2
+type: lesson
+title: 客製需求與飲食忌口溝通
+mission: 流暢說出詢問食材內容與請求去除／替換肉類的禮貌句。
+vocab:
+- word: ぬき
+  meaning: 去除／不加
+- word: ぎゅうにく
+  meaning: 牛肉
+- word: ぶたにく
+  meaning: 豚肉，豬肉
+- word: とりにく
+  meaning: 鶏肉，雞肉
+- word: かえる
+  meaning: 更換
+sentences:
+- ja: 牛肉が食べられないのですが、豚肉に変えられますか。
+  reading: ぎゅうにくがたべられないのですがぶたにくにかえられますか
+  zh: 我不吃牛肉，請問可以換成豬肉嗎？
+  register: green
+- ja: ネギ抜きでお願いします。
+  reading: ねぎぬきでおねがいします
+  zh: 請不要加蔥。
+  register: green
+- ja: これに牛肉は入っていますか。
+  reading: これにぎゅうにくははいっていますか
+  zh: 請問這道菜裡面有含牛肉嗎？
+  register: green

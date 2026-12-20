@@ -1,0 +1,36 @@
+# Day 15｜動詞 ます形 與日常作息（現在／未來／否定）
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 15
+week: 3
+type: lesson
+title: 動詞 ます形 與日常作息（現在／未來／否定）
+mission: 將 3 個動詞準確切換「肯定 ます / 否定 ません / 過去 ました」。
+vocab:
+- word: おきる
+  meaning: 起床
+- word: はたらく
+  meaning: 工作
+- word: やすむ
+  meaning: 休息
+- word: ねる
+  meaning: 睡覺（ます形：ねます）
+- word: まいにち
+  meaning: 每天
+sentences:
+- ja: 毎日七時に起きます。
+  reading: まいにちしちじにおきます
+  zh: 我每天七點起床。
+  register: green
+  note: 七時 標準讀 しちじ，也有人說 ななじ
+  also_accept:
+  - まいにちななじにおきます
+- ja: 明日は早く出発します。
+  reading: あしたははやくしゅっぱつします
+  zh: 明天會早一點出發。
+  register: green
+- ja: 今日はお酒を飲みません。
+  reading: きょうはおさけをのみません
+  zh: 我今天不喝酒。
+  register: green

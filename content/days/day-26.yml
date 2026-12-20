@@ -1,0 +1,34 @@
+# Day 26｜購物試穿、退稅與尺寸顏色詢問
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 26
+week: 4
+type: lesson
+title: 購物試穿、退稅與尺寸顏色詢問
+mission: 完成「問尺寸 → 試穿 → 問免稅」三連句無卡頓輸出。
+vocab:
+- word: しちゃく
+  meaning: 試穿
+- word: サイズ
+  meaning: 尺寸
+- word: めんぜい
+  meaning: 免稅／退稅
+- word: べつのいろ
+  meaning: 其他顏色
+- word: あたらしい
+  meaning: 新的
+sentences:
+- ja: これを試着してもいいですか。
+  reading: これをしちゃくしてもいいですか
+  zh: 請問這件可以試穿嗎？
+  register: green
+- ja: もう少し大きいサイズはありますか。
+  reading: もうすこしおおきいさいずはありますか
+  zh: 請問有再大一點的尺寸嗎？
+  register: green
+- ja: 免税の手続きはここでできますか。
+  reading: めんぜいのてつづきはここでできますか
+  zh: 請問退稅手續是在這裡辦嗎？
+  register: green
+  note: 2026 年 11 月起日本免稅改為「先付稅、出境時在機場退稅」，店員可能請你到機場辦理

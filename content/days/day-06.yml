@@ -1,0 +1,34 @@
+# Day 6｜超商結帳與日常購物
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 6
+week: 1
+type: lesson
+title: 超商結帳與日常購物
+mission: 模擬超商店員詢問「袋子／加熱／支付方式」時的 3 句流暢回應。
+vocab:
+- word: あたためる
+  meaning: 加熱
+- word: カード
+  meaning: 信用卡
+- word: レシート
+  meaning: 收據
+- word: おつり
+  meaning: 找零
+- word: べつべつ
+  meaning: 分開結
+sentences:
+- ja: 温めてもらえますか。
+  reading: あたためてもらえますか
+  zh: 可以幫我加熱嗎？
+  register: green
+- ja: クレジットカードは使えますか。
+  reading: くれじっとかーどはつかえますか
+  zh: 請問可以刷信用卡嗎？
+  register: green
+- ja: お会計は別々でお願いします。
+  reading: おかいけいはべつべつでおねがいします
+  zh: 麻煩分開結帳。
+  register: green
+  note: 多用在餐廳；超商很少分開結帳

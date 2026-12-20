@@ -1,0 +1,34 @@
+# Day 13｜飯店入住、寄放行李與設施詢問
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 13
+week: 2
+type: lesson
+title: 飯店入住、寄放行李與設施詢問
+mission: 完整唸出辦理入住、寄放行李與詢問設施規則三句。
+vocab:
+- word: チェックイン
+  meaning: 入住
+- word: にもつ
+  meaning: 行李
+- word: あずける
+  meaning: 寄放
+- word: かしきり
+  meaning: 包場／私人湯屋
+- word: ちょうしょく
+  meaning: 早餐
+sentences:
+- ja: チェックインをお願いします。予約した林です。
+  reading: ちぇっくいんをおねがいしますよやくしたはやしです
+  zh: 我要辦理入住，我姓〇〇，有預約。
+  register: green
+  note: 把「林（はやし）」換成自己的姓氏
+- ja: チェックアウト後、荷物を預けてもいいですか。
+  reading: ちぇっくあうとごにもつをあずけてもいいですか
+  zh: 退房後可以寄放行李嗎？
+  register: green
+- ja: 貸切風呂は予約が必要ですか。
+  reading: かしきりぶろはよやくがひつようですか
+  zh: 請問私人湯屋需要先預約嗎？
+  register: green

@@ -1,0 +1,34 @@
+# Day 18｜過去式 た形 與經驗分享（〜たことがあります）
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 18
+week: 3
+type: lesson
+title: 過去式 た形 與經驗分享（〜たことがあります）
+mission: 用 〜たことがあります 說出一個自己去過或吃過的經驗。
+vocab:
+- word: いく
+  meaning: 去 → いった
+- word: たべる
+  meaning: 吃 → たべた
+- word: みる
+  meaning: 看 → みた
+- word: まえに
+  meaning: 以前
+- word: はじめて
+  meaning: 第一次
+sentences:
+- ja: 前に日本へ行ったことがあります。
+  reading: まえににほんへいったことがあります
+  zh: 我以前去過日本。
+  register: green
+- ja: ここに来るのは初めてです。
+  reading: ここにくるのははじめてです
+  zh: 這是我第一次來這裡。
+  register: green
+- ja: 昨日食べたラーメンはとても美味しかったです。
+  reading: きのうたべたらーめんはとてもおいしかったです
+  zh: 昨天吃的拉麵非常好吃。
+  register: green
+  note: 評論主題用「は」較自然

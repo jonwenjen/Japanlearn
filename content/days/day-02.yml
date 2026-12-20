@@ -1,0 +1,34 @@
+# Day 2｜四合一萬用起手式
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 2
+week: 1
+type: lesson
+title: 四合一萬用起手式
+mission: 在 10 秒內自然連貫說出「呼叫店員 → 指定商品 → 婉拒塑膠袋」。
+vocab:
+- word: すみません
+  meaning: 不好意思／請問
+- word: お願いします
+  meaning: 拜託了
+- word: 大丈夫
+  meaning: だいじょうぶ，沒問題
+- word: ありがとう
+  meaning: 謝謝
+- word: ちょっと
+  meaning: 稍微／有點
+sentences:
+- ja: すみません、ちょっといいですか。
+  reading: すみませんちょっといいですか
+  zh: 不好意思，請問方便打擾一下嗎？
+  register: green
+- ja: 袋は大丈夫です。
+  reading: ふくろはだいじょうぶです
+  zh: 不用袋子，沒關係。
+  register: green
+  note: 婉拒必備
+- ja: これをお願いします。
+  reading: これをおねがいします
+  zh: 麻煩給我這個。
+  register: green

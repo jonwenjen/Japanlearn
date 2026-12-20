@@ -1,0 +1,33 @@
+# Day 28｜興趣閒聊與破冰對話
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 28
+week: 4
+type: lesson
+title: 興趣閒聊與破冰對話
+mission: 用 3 句自然分享自己的興趣與對這趟體驗的感想。
+vocab:
+- word: しゅみ
+  meaning: 興趣
+- word: りょこう
+  meaning: 旅行
+- word: スポーツ
+  meaning: 運動
+- word: しゅうまつ
+  meaning: 週末
+- word: たのしい
+  meaning: 開心／好玩
+sentences:
+- ja: 休みの日はよくスノーボードや海に行きます。
+  reading: やすみのひはよくすのーぼーどやうみにいきます
+  zh: 放假的時候我常去滑雪或去海邊。
+  register: green
+- ja: 日本の食べ物が大好きです。
+  reading: にほんのたべものがだいすきです
+  zh: 我非常喜歡日本食物。
+  register: green
+- ja: すごく楽しかったです、また来たいです。
+  reading: すごくたのしかったですまたきたいです
+  zh: 非常開心，下次還想再來！
+  register: green

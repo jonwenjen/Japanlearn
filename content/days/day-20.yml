@@ -1,0 +1,33 @@
+# Day 20｜提議、比較與確認（〜ほうがいいですか）
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 20
+week: 3
+type: lesson
+title: 提議、比較與確認（〜ほうがいいですか）
+mission: 用 〜たほうがいいですか 與 AとB、どっちが〜 完成語音比對。
+vocab:
+- word: よやく
+  meaning: 預約
+- word: はやめ
+  meaning: 提早一點
+- word: どっち
+  meaning: 哪一個
+- word: べんり
+  meaning: 方便
+- word: まよう
+  meaning: 猶豫／迷路
+sentences:
+- ja: 先に予約したほうがいいですか。
+  reading: さきによやくしたほうがいいですか
+  zh: 先預約會比較好嗎？
+  register: green
+- ja: 電車とバス、どっちが便利ですか。
+  reading: でんしゃとばすどっちがべんりですか
+  zh: 電車跟巴士，哪一個比較方便？
+  register: green
+- ja: 早めに出たほうがいいですね。
+  reading: はやめにでたほうがいいですね
+  zh: 提早一點出門比較好呢。
+  register: green

@@ -1,0 +1,34 @@
+# Day 4｜數字、點數與時間表達
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 4
+week: 1
+type: lesson
+title: 數字、點數與時間表達
+mission: 套換人數（ひとり／ふたり／さんにん）與數量（ひとつ／ふたつ）完成麥克風測試。
+vocab:
+- word: ひとつ
+  meaning: 一個
+- word: ふたり
+  meaning: 兩個人
+- word: いくら
+  meaning: 多少錢
+- word: なんじ
+  meaning: 幾點
+- word: いま
+  meaning: 現在
+sentences:
+- ja: 二人です。空いていますか。
+  reading: ふたりですあいていますか
+  zh: 我們兩位，請問有空位嗎？
+  register: green
+- ja: これはいくらですか。
+  reading: これはいくらですか
+  zh: 請問這個多少錢？
+  register: green
+- ja: 何時まで開いていますか。
+  reading: なんじまであいていますか
+  zh: 請問營業到幾點？
+  register: green
+  note: 開いて 讀 あいて（營業中）；Day 24 的 空いて 讀 すいて（人少）

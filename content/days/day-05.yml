@@ -1,0 +1,33 @@
+# Day 5｜詢問有無、位置與方向
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 5
+week: 1
+type: lesson
+title: 詢問有無、位置與方向
+mission: 用 〜はありますか 與 〜はどこですか 各自即興替換 2 個名詞唸出。
+vocab:
+- word: どこ
+  meaning: 哪裡
+- word: トイレ
+  meaning: 廁所
+- word: かいさつ
+  meaning: 改札，剪票口
+- word: ちかく
+  meaning: 附近
+- word: みぎ／ひだり
+  meaning: 右／左
+sentences:
+- ja: すみません、トイレはどこですか。
+  reading: すみませんといれはどこですか
+  zh: 不好意思，請問廁所在哪裡？
+  register: green
+- ja: ここにWi-Fiはありますか。
+  reading: ここにわいふぁいはありますか
+  zh: 請問這裡有 Wi-Fi 嗎？
+  register: green
+- ja: 一番近いコンビニはどこですか。
+  reading: いちばんちかいこんびにはどこですか
+  zh: 最近的便利商店在哪裡？
+  register: green

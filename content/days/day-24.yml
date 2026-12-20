@@ -1,0 +1,35 @@
+# Day 24｜語尾助詞與語氣微調（ね／よ／かな／かも）
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 24
+week: 4
+type: lesson
+title: 語尾助詞與語氣微調（ね／よ／かな／かも）
+mission: 用不同語尾唸出同一句，體會「告知（よ）」與「共鳴（ね）」的語調落差。
+vocab:
+- word: ね
+  meaning: 求共鳴
+- word: よ
+  meaning: 提醒告知
+- word: かな
+  meaning: 思考不確定
+- word: かも
+  meaning: 說不定
+- word: みたい
+  meaning: 好像……
+sentences:
+- ja: 今日はすごく寒いですね。
+  reading: きょうはすごくさむいですね
+  zh: 今天真的好冷呢。
+  register: green
+- ja: あっちのほうが空いていますよ。
+  reading: あっちのほうがすいていますよ
+  zh: 那邊比較空喔！
+  register: green
+  note: 空いて 在這裡讀 すいて（人少、有空位），跟 Day 4 的 開いて（あいて）不同
+- ja: 雨が降るかもしれませんね。
+  reading: あめがふるかもしれませんね
+  zh: 說不定會下雨呢。
+  casual: 降るかもね
+  register: green

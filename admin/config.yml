@@ -1,0 +1,84 @@
+# Sveltia CMS 設定：定義 /admin 表單有哪些欄位。一般不需要修改。
+backend:
+  name: github
+  repo: jonwenjen/Japanlearn
+  branch: main
+media_folder: assets/uploads
+public_folder: /assets/uploads
+locale: zh_Hant
+
+collections:
+  - name: days
+    label: 每日課程（Day 1–30）
+    label_singular: 每日課程
+    folder: content/days
+    extension: yml
+    format: yaml
+    create: false
+    delete: false
+    identifier_field: title
+    summary: "Day {{day}}｜{{title}}"
+    sortable_fields: [day]
+    fields:
+      - { name: day, label: 第幾天, widget: number, value_type: int, min: 1, max: 30 }
+      - { name: week, label: 第幾週, widget: number, value_type: int, min: 1, max: 4 }
+      - name: type
+        label: 類型
+        widget: select
+        options:
+          - { label: 一般課程, value: lesson }
+          - { label: 複習日, value: review }
+          - { label: 結業, value: final }
+      - { name: title, label: 標題, widget: string }
+      - { name: focus, label: 複習重點, widget: string, required: false }
+      - { name: mission, label: 口說任務, widget: text, required: false }
+      - name: vocab
+        label: 核心單字
+        widget: list
+        required: false
+        summary: "{{word}}｜{{meaning}}"
+        fields:
+          - { name: word, label: 單字（日文）, widget: string }
+          - { name: meaning, label: 中文意思, widget: string, required: false }
+      - name: sentences
+        label: 實戰句子
+        widget: list
+        summary: "{{ja}}"
+        fields:
+          - { name: ja, label: 日文句子, widget: string }
+          - { name: reading, label: 平假名讀音（不含標點、空白，語音比對用）, widget: string }
+          - { name: zh, label: 中文意思, widget: string }
+          - { name: casual, label: 口語版（選填）, widget: string, required: false }
+          - name: register
+            label: 使用場合
+            widget: select
+            default: green
+            options:
+              - { label: 綠：對陌生人、店員都可以, value: green }
+              - { label: 黃：看場合, value: yellow }
+              - { label: 紅：只對朋友, value: red }
+          - { name: note, label: 筆記／發音提醒（選填）, widget: text, required: false }
+          - { name: also_accept, label: 其他可接受的讀音（選填）, widget: list, required: false }
+      - { name: final_test, label: 結業測驗說明（選填）, widget: text, required: false }
+      - { name: next_steps, label: 之後怎麼繼續（選填）, widget: text, required: false }
+
+  - name: settings
+    label: 網站設定
+    files:
+      - name: site
+        label: 網站標題與每週名稱
+        file: content/site.yml
+        format: yaml
+        fields:
+          - { name: title, label: 網站名稱, widget: string }
+          - { name: subtitle, label: 副標題, widget: string }
+          - { name: goal, label: 學習目標, widget: string }
+          - { name: daily_minutes, label: 每天分鐘數, widget: number, value_type: int }
+          - { name: slow_rate, label: 慢速倍率, widget: number, value_type: float, min: 0.5, max: 1 }
+          - name: weeks
+            label: 每週名稱
+            widget: list
+            summary: "Week {{week}}｜{{title}}"
+            fields:
+              - { name: week, label: 第幾週, widget: number, value_type: int }
+              - { name: title, label: 名稱, widget: string }

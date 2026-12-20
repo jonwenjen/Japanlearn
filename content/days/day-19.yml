@@ -1,0 +1,33 @@
+# Day 19｜委婉請託與尋求協助（〜てもらえますか）
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 19
+week: 3
+type: lesson
+title: 委婉請託與尋求協助（〜てもらえますか）
+mission: 遇到對方語速太快時，立即自然說出「請說慢一點／再說一次」。
+vocab:
+- word: とる
+  meaning: 拍照／拿取
+- word: かくにん
+  meaning: 確認
+- word: てつだう
+  meaning: 幫忙
+- word: たすかる
+  meaning: 幫大忙了
+- word: もういちど
+  meaning: 再一次
+sentences:
+- ja: もう少しゆっくり話してもらえますか。
+  reading: もうすこしゆっくりはなしてもらえますか
+  zh: 可以請您說慢一點嗎？
+  register: green
+- ja: 写真を撮ってもらえますか。
+  reading: しゃしんをとってもらえますか
+  zh: 可以幫我拍張照嗎？
+  register: green
+- ja: ありがとうございます、助かります。
+  reading: ありがとうございますたすかります
+  zh: 謝謝您，真是幫了大忙！
+  register: green

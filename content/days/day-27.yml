@@ -1,0 +1,35 @@
+# Day 27｜身體不適、藥妝採買與緊急求助
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 27
+week: 4
+type: lesson
+title: 身體不適、藥妝採買與緊急求助
+mission: 清楚說出遺失物品與身體症狀求助句。
+vocab:
+- word: やっきょく
+  meaning: 藥局
+- word: わすれもの
+  meaning: 遺失物
+- word: ねつ
+  meaning: 發燒
+- word: いたい
+  meaning: 痛
+- word: なくす
+  meaning: 弄丟
+- word: きゅうきゅうしゃ
+  meaning: 救急車，救護車（緊急電話 119；報警 110）
+sentences:
+- ja: 喉が痛いので、よく効く薬はありますか。
+  reading: のどがいたいのでよくきくくすりはありますか
+  zh: 我喉嚨痛，請問有效果好的藥嗎？
+  register: green
+- ja: 電車に忘れ物をしてしまいました。
+  reading: でんしゃにわすれものをしてしまいました
+  zh: 我不小心把東西忘在電車裡了。
+  register: green
+- ja: 困っています。少し手伝ってもらえますか。
+  reading: こまっていますすこしてつだってもらえますか
+  zh: 我遇到一點困難，可以請您幫個忙嗎？
+  register: green

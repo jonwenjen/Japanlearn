@@ -1,0 +1,33 @@
+# Day 11｜表達意願、喜好與委婉感受（〜たいです）
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 11
+week: 2
+type: lesson
+title: 表達意願、喜好與委婉感受（〜たいです）
+mission: 練習 〜が〜たいです 句型並加上 ちょっと 緩衝語氣。
+vocab:
+- word: のむ
+  meaning: 喝
+- word: いく
+  meaning: 去
+- word: みる
+  meaning: 看
+- word: おいしい
+  meaning: 好吃
+- word: すごい
+  meaning: 好厲害
+sentences:
+- ja: 温かいコーヒーが飲みたいです。
+  reading: あたたかいこーひーがのみたいです
+  zh: 我想喝熱咖啡。
+  register: green
+- ja: 地元の美味しいお店に行きたいです。
+  reading: じもとのおいしいおみせにいきたいです
+  zh: 我想去當地好吃的店。
+  register: green
+- ja: ちょっと辛いですけど、美味しいです。
+  reading: ちょっとからいですけどおいしいです
+  zh: 有點辣，但是很好吃。
+  register: green

@@ -1,0 +1,35 @@
+# Day 29｜突發狀況壓力測試（綜合反應）
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 29
+week: 4
+type: lesson
+title: 突發狀況壓力測試（綜合反應）
+mission: 不看日文提示，在 5 秒反應倒數內直接說出三句緊急應對句。
+vocab:
+- word: まちがえる
+  meaning: 搞錯
+- word: ちゅうし
+  meaning: 取消／停駛
+- word: べつの
+  meaning: 其他的
+- word: まにあう
+  meaning: 趕得上
+- word: だいじょうぶ
+  meaning: 沒關係
+- word: うんきゅう
+  meaning: 運休，電車／巴士停駛（中止 多用於活動取消）
+sentences:
+- ja: すみません、乗る電車を間違えてしまいました。
+  reading: すみませんのるでんしゃをまちがえてしまいました
+  zh: 不好意思，我搭錯電車了。
+  register: green
+- ja: すみません、注文したものと違うみたいです。
+  reading: すみませんちゅうもんしたものとちがうみたいです
+  zh: 不好意思，這好像跟我點的不一樣。
+  register: green
+- ja: 次のバスに間に合いますか。
+  reading: つぎのばすにまにあいますか
+  zh: 請問趕得上下一班公車嗎？
+  register: green

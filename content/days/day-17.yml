@@ -1,0 +1,36 @@
+# Day 17｜正在進行與狀態（〜ています ⇄ 口語 〜てる）
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 17
+week: 3
+type: lesson
+title: 正在進行與狀態（〜ています ⇄ 口語 〜てる）
+mission: 每句分別用「課本標準形」與「口語 〜てる」各通過一次麥克風辨識。
+vocab:
+- word: さがす
+  meaning: 尋找
+- word: すむ
+  meaning: 居住
+- word: まつ
+  meaning: 等待
+- word: 降る
+  meaning: ふる，下雨／下雪
+- word: つかう
+  meaning: 使用
+sentences:
+- ja: 今、駅で友達を待っています。
+  reading: いまえきでともだちをまっています
+  zh: 我現在正在車站等朋友。
+  casual: 待ってる
+  register: green
+- ja: 外は雪が降っていますね。
+  reading: そとはゆきがふっていますね
+  zh: 外面正在下雪呢。
+  casual: 降ってるね
+  register: green
+- ja: お土産を探しています。
+  reading: おみやげをさがしています
+  zh: 我正在找伴手禮。
+  casual: 探してる
+  register: green

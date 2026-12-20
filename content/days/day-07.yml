@@ -1,0 +1,24 @@
+# Day 7｜Week 1 綜合口說實戰複習
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 7
+week: 1
+type: review
+title: Week 1 綜合口說實戰複習
+focus: 長促音辨識、萬用四詞、詢問位置與結帳。
+mission: Week 1 隨機抽考 6 句，平均正確率 ≥ 85%。
+vocab: []
+sentences:
+- ja: すみません、駅はどの方向ですか。
+  reading: すみませんえきはどのほうこうですか
+  zh: 不好意思，請問車站在哪個方向？
+  register: green
+- ja: これとこれを一つずつお願いします。
+  reading: これとこれをひとつずつおねがいします
+  zh: 麻煩這個跟這個各來一個。
+  register: green
+- ja: レシートは大丈夫です、ありがとうございます。
+  reading: れしーとはだいじょうぶですありがとうございます
+  zh: 不用收據沒關係，謝謝。
+  register: green

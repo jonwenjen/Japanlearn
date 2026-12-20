@@ -1,0 +1,34 @@
+# Day 16｜動詞 て形 連接動作與禮貌請求（〜てください）
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 16
+week: 3
+type: lesson
+title: 動詞 て形 連接動作與禮貌請求（〜てください）
+mission: 唸出 3 句含不同動詞分類的て形請求句，不混淆 って／いて／して。
+vocab:
+- word: まつ
+  meaning: 等待 → まって
+- word: かく
+  meaning: 寫 → かいて
+- word: みせる
+  meaning: 給看 → みせて
+- word: おしえる
+  meaning: 告訴 → おしえて
+- word: ゆっくり
+  meaning: 慢慢地
+sentences:
+- ja: ちょっと待ってください。
+  reading: ちょっとまってください
+  zh: 請稍等一下。
+  register: green
+- ja: ここに名前を書いてください。
+  reading: ここになまえをかいてください
+  zh: 請在這裡寫上名字。
+  register: green
+- ja: 道を教えてください。
+  reading: みちをおしえてください
+  zh: 請告訴我怎麼走。
+  register: green
+  note: 教える → 教えて

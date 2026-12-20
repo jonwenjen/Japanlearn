@@ -1,0 +1,24 @@
+# Day 21｜Week 3 綜合口說實戰複習
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 21
+week: 3
+type: review
+title: Week 3 綜合口說實戰複習
+focus: 時態切換（現在／進行／過去）、禮貌請託與比較建議。
+mission: Week 3 隨機抽考 6 句，平均正確率 ≥ 85%。
+vocab: []
+sentences:
+- ja: すみません、もう一度言ってもらえますか。
+  reading: すみませんもういちどいってもらえますか
+  zh: 不好意思，可以請您再說一次嗎？
+  register: green
+- ja: この料理は食べたことがないので、試してみたいです。
+  reading: このりょうりはたべたことがないのでためしてみたいです
+  zh: 這道菜我沒吃過，想試試看。
+  register: green
+- ja: 混んでいるので、少し待ったほうがいいですか。
+  reading: こんでいるのですこしまったほうがいいですか
+  zh: 因為人很多，稍微等一下比較好嗎？
+  register: green

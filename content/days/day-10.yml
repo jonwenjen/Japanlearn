@@ -1,0 +1,33 @@
+# Day 10｜請求允許與規則確認（〜てもいいですか）
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 10
+week: 2
+type: lesson
+title: 請求允許與規則確認（〜てもいいですか）
+mission: 以 〜てもいいですか 準確唸出 3 種不同請求，注意動詞て形促音。
+vocab:
+- word: しゃしん
+  meaning: 照片
+- word: すわる
+  meaning: 坐下
+- word: じゅうでん
+  meaning: 充電
+- word: もちこみ
+  meaning: 自帶外食
+- word: きんし
+  meaning: 禁止
+sentences:
+- ja: ここで写真を撮ってもいいですか。
+  reading: ここでしゃしんをとってもいいですか
+  zh: 請問這裡可以拍照嗎？
+  register: green
+- ja: ここに座ってもいいですか。
+  reading: ここにすわってもいいですか
+  zh: 請問可以坐這裡嗎？
+  register: green
+- ja: 携帯を充電してもいいですか。
+  reading: けいたいをじゅうでんしてもいいですか
+  zh: 請問可以幫手機充電嗎？
+  register: green

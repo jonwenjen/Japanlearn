@@ -1,0 +1,33 @@
+# Day 25｜預約、排隊與更改時間溝通
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 25
+week: 4
+type: lesson
+title: 預約、排隊與更改時間溝通
+mission: 流暢唸出詢問候位時間與通知可能遲到的禮貌表達。
+vocab:
+- word: まちじかん
+  meaning: 等待時間
+- word: キャンセル
+  meaning: 取消
+- word: へんこう
+  meaning: 變更
+- word: なまえ
+  meaning: 名字
+- word: おくれる
+  meaning: 遲到
+sentences:
+- ja: どのくらい待ちますか。
+  reading: どのくらいまちますか
+  zh: 請問大概要等多久？
+  register: green
+- ja: 予約の時間を変更したいのですが。
+  reading: よやくのじかんをへんこうしたいのですが
+  zh: 我想更改預約時間。
+  register: green
+- ja: 少し遅れそうです。すみません。
+  reading: すこしおくれそうですすみません
+  zh: 可能會稍微晚一點到，不好意思。
+  register: green

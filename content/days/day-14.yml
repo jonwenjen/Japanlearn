@@ -1,0 +1,25 @@
+# Day 14｜Week 2 綜合口說實戰複習
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 14
+week: 2
+type: review
+title: Week 2 綜合口說實戰複習
+focus: 8 大核心句型實際串聯應用。
+mission: Week 2 隨機抽考 6 句，平均正確率 ≥ 85%。
+vocab: []
+sentences:
+- ja: すみません、荷物を預けたいのですが、大丈夫ですか。
+  reading: すみませんにもつをあずけたいのですがだいじょうぶですか
+  zh: 不好意思，我想寄放行李，可以嗎？
+  register: green
+- ja: 豚肉か鶏肉の料理で、おすすめはありますか。
+  reading: ぶたにくかとりにくのりょうりでおすすめはありますか
+  zh: 豬肉或雞肉的料理裡，有推薦的嗎？
+  register: green
+  note: 比「おすすめしてもらえますか」自然
+- ja: 空港行きのバス乗り場はどこですか。
+  reading: くうこうゆきのばすのりばはどこですか
+  zh: 請問往機場的巴士乘車處在哪裡？
+  register: green

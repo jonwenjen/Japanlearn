@@ -1,0 +1,33 @@
+# Day 12｜交通轉乘、購票與搭車確認
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 12
+week: 2
+type: lesson
+title: 交通轉乘、購票與搭車確認
+mission: 模擬問月台、確認停靠站與人潮中借過下車。
+vocab:
+- word: のりかえ
+  meaning: 換車／轉乘
+- word: ホーム
+  meaning: 月台
+- word: しゅうでん
+  meaning: 末班車
+- word: きっぷ
+  meaning: 車票
+- word: おりる
+  meaning: 下車
+sentences:
+- ja: この電車は長野駅に停まりますか。
+  reading: このでんしゃはながのえきにとまりますか
+  zh: 這班電車有停長野站嗎？
+  register: green
+- ja: どこで乗り換えればいいですか。
+  reading: どこでのりかえればいいですか
+  zh: 請問要在哪裡轉車比較好？
+  register: green
+- ja: 次の駅で降ります。すみません。
+  reading: つぎのえきでおりますすみません
+  zh: 我下一站要下車，借過一下。
+  register: green

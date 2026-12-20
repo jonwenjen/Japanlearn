@@ -1,0 +1,35 @@
+# Day 3｜日常打招呼與禮貌寒暄
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 3
+week: 1
+type: lesson
+title: 日常打招呼與禮貌寒暄
+mission: 不看文字完成自我介紹並禮貌告知正在學日文。
+vocab:
+- word: おはようございます
+  meaning: 早安
+- word: こんにちは
+  meaning: 你好
+- word: こんばんは
+  meaning: 晚上好（不是睡前的「晚安」）
+- word: はじめまして
+  meaning: 初次見面
+- word: よろしく
+  meaning: 請多指教
+- word: おやすみなさい
+  meaning: 晚安（睡前說）
+sentences:
+- ja: はじめまして、台湾から来ました。
+  reading: はじめましてたいわんからきました
+  zh: 初次見面，我從台灣來的。
+  register: green
+- ja: 日本語はまだ少ししか話せません。
+  reading: にほんごはまだすこししかはなせません
+  zh: 我日文還只會說一點點。
+  register: green
+- ja: こちらこそ、よろしくお願いします。
+  reading: こちらこそよろしくおねがいします
+  zh: 彼此彼此，請多多指教。
+  register: green

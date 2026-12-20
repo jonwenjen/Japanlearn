@@ -1,0 +1,36 @@
+# Day 1｜長音、促音與母音無聲化（避開聽說地雷）
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 1
+week: 1
+type: lesson
+title: 長音、促音與母音無聲化（避開聽說地雷）
+mission: 精準唸出 きて／きって 與 おばさん／おばあさん 拍數差異，ASR 辨識不混淆。
+vocab:
+- word: おばさん
+  meaning: 阿姨
+- word: おばあさん
+  meaning: 奶奶
+- word: きて
+  meaning: 來
+- word: きって
+  meaning: 郵票／切
+- word: すき
+  meaning: 喜歡，無聲化唸近 ski
+sentences:
+- ja: 切手を一枚ください。
+  reading: きってをいちまいください
+  zh: 請給我一張郵票。
+  register: green
+  note: 注意 きって 促音停一拍
+- ja: これ、すごく好きです。
+  reading: これすごくすきです
+  zh: 我超喜歡這個。
+  register: green
+  note: すき 的 す 無聲化，聽起來接近 ski
+- ja: あそこに病院があります。
+  reading: あそこにびょういんがあります
+  zh: 那裡有醫院。
+  register: green
+  note: 區分 びょういん（醫院）與 びよういん（美容院）

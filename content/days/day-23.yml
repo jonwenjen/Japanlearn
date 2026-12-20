@@ -1,0 +1,33 @@
+# Day 23｜讓日文變自然的附和詞與萬用副詞
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 23
+week: 4
+type: lesson
+title: 讓日文變自然的附和詞與萬用副詞
+mission: 在對話模擬中自然插入 なるほど、とりあえず、やっぱり。
+vocab:
+- word: なるほど
+  meaning: 原來如此
+- word: やっぱり
+  meaning: 果然／還是
+- word: とりあえず
+  meaning: 總之先
+- word: せっかく
+  meaning: 難得
+- word: そうなんですね
+  meaning: 原來是這樣啊
+sentences:
+- ja: とりあえず生ビールをお願いします。
+  reading: とりあえずなまびーるをおねがいします
+  zh: 總之先來杯生啤。
+  register: green
+- ja: せっかく来たので、一番有名なものを食べたいです。
+  reading: せっかくきたのでいちばんゆうめいなものをたべたいです
+  zh: 難得都來了，想吃最有名的東西。
+  register: green
+- ja: なるほど、やっぱり予約が必要なんですね。
+  reading: なるほどやっぱりよやくがひつようなんですね
+  zh: 原來如此，果然還是需要預約啊。
+  register: green

@@ -1,0 +1,33 @@
+# Day 22｜五大高頻口語縮音實戰
+# 這個檔案可以直接修改，也可以到網站的 /admin 用表單修改。
+# ja = 日文句子，reading = 平假名讀音（語音比對用），zh = 中文意思
+# register：green 對陌生人／店員都安全，yellow 看場合，red 只對朋友
+day: 22
+week: 4
+type: lesson
+title: 五大高頻口語縮音實戰
+mission: 切換課本／口語開關，完整聽辨並唸出五組縮音例句。
+vocab:
+- word: 〜ている→〜てる
+  meaning: ''
+- word: 〜ておく→〜とく
+  meaning: ''
+- word: 〜てしまう→〜ちゃう
+  meaning: ''
+- word: 〜なければ→〜なきゃ
+  meaning: ''
+- word: 〜ではない→〜じゃない
+  meaning: ''
+sentences:
+- ja: あ、傘を忘れちゃった。
+  reading: あかさをわすれちゃった
+  zh: 啊，不小心忘記帶傘了。
+  register: red
+- ja: 先に見とくね。
+  reading: さきにみとくね
+  zh: 我先看一下喔。
+  register: red
+- ja: もう行かなきゃ。
+  reading: もういかなきゃ
+  zh: 得走了（該出發了）。
+  register: red
