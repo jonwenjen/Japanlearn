@@ -97,15 +97,49 @@
   }
   if ('speechSynthesis' in window) {
     pickVoice();
-    speechSynthesis.onvoiceschanged = pickVoice;
+    speechSynthesis.onvoiceschanged = () => {
+      pickVoice();
+      // iPhone 常在頁面載入後才拿到聲音清單；在設定頁時重畫一次下拉選單
+      if ((location.hash || '').startsWith('#/settings') && typeof route === 'function') route();
+    };
   }
+  // iPhone Safari 注意事項：
+  // 1. 沒在唸的時候呼叫 cancel()，接著馬上 speak() 常會把句子吞掉，所以只在真的在唸時才 cancel。
+  // 2. 一定要在點擊事件裡同步呼叫 speak()，不能放進 setTimeout 或 await 之後。
+  // 3. 朗讀物件要留一個參照，否則可能在唸完前被回收、聲音中斷。
+  let currentUtterance = null;
+  let speechUnlocked = false;
+  function stopSpeaking() {
+    if (!('speechSynthesis' in window)) return;
+    if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel();
+  }
+  function unlockSpeech() {
+    // 第一次碰觸畫面時先唸一段無聲的空白，讓 iPhone 允許之後的朗讀
+    if (speechUnlocked || !('speechSynthesis' in window)) return;
+    speechUnlocked = true;
+    try {
+      const u = new SpeechSynthesisUtterance(' ');
+      u.volume = 0;
+      u.lang = 'ja-JP';
+      speechSynthesis.speak(u);
+    } catch (e) { /* 忽略 */ }
+  }
+  document.addEventListener('touchend', unlockSpeech, { once: true, passive: true });
   function speak(text, slow) {
     if (!('speechSynthesis' in window)) { alertBox('這個瀏覽器不支援朗讀。'); return; }
-    speechSynthesis.cancel();
+    speechUnlocked = true;
+    if (!jaVoice) pickVoice();
+    stopSpeaking();
+    if (speechSynthesis.paused) speechSynthesis.resume();
     const u = new SpeechSynthesisUtterance(text);
     u.lang = 'ja-JP';
     if (jaVoice) u.voice = jaVoice;
     u.rate = slow ? Number(state.settings.slowRate || site.slow_rate || 0.8) : 1;
+    u.onerror = (e) => {
+      if (e.error === 'interrupted' || e.error === 'canceled') return;
+      alertBox(`朗讀失敗（${e.error || '未知原因'}）。請確認手機沒有開靜音，並在設定選一個日文聲音再試。`);
+    };
+    currentUtterance = u;
     speechSynthesis.speak(u);
   }
 
@@ -487,7 +521,7 @@
   document.addEventListener('keydown', (e) => { if (keyHandler) keyHandler(e); });
   function route() {
     stopRecording();
-    if ('speechSynthesis' in window) speechSynthesis.cancel();
+    stopSpeaking();
     keyHandler = null; app.onclick = null;
     const h = location.hash || '#/';
     const m = /^#\/day\/(\d+)/.exec(h);
