@@ -125,22 +125,64 @@
     } catch (e) { /* 忽略 */ }
   }
   document.addEventListener('touchend', unlockSpeech, { once: true, passive: true });
-  function speak(text, slow) {
-    if (!('speechSynthesis' in window)) { alertBox('這個瀏覽器不支援朗讀。'); return; }
+  // 朗讀狀態記錄，顯示在設定頁的「朗讀檢測」，方便找出沒聲音的原因
+  const APP_VERSION = '2026-12-21c';
+  let speechLog = '還沒朗讀過';
+  function logSpeech(msg) {
+    speechLog = msg;
+    const el = document.getElementById('speech-status');
+    if (el) el.textContent = msg;
+  }
+  function makeUtterance(text, slow, withVoice) {
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = 'ja-JP';
+    if (withVoice && jaVoice) u.voice = jaVoice;
+    u.rate = slow ? Number(state.settings.slowRate || site.slow_rate || 0.8) : 1;
+    u.volume = 1;
+    return u;
+  }
+  function speak(text, slow, forceNoVoice) {
+    if (!('speechSynthesis' in window)) { alertBox('這個瀏覽器不支援朗讀。'); logSpeech('這個瀏覽器不支援朗讀'); return; }
     speechUnlocked = true;
     if (!jaVoice) pickVoice();
     stopSpeaking();
     if (speechSynthesis.paused) speechSynthesis.resume();
-    const u = new SpeechSynthesisUtterance(text);
-    u.lang = 'ja-JP';
-    if (jaVoice) u.voice = jaVoice;
-    u.rate = slow ? Number(state.settings.slowRate || site.slow_rate || 0.8) : 1;
+    // 曾經「指定聲音沒反應、不指定才有聲音」的裝置，之後都不指定聲音
+    const withVoice = !forceNoVoice && !state.settings.noVoiceObject;
+    const u = makeUtterance(text, slow, withVoice);
+    let started = false;
+    const label = withVoice && jaVoice ? `聲音：${jaVoice.name}` : '聲音：系統預設（ja-JP）';
+    u.onstart = () => { started = true; logSpeech(`正在朗讀（${label}）`); };
+    u.onend = () => { logSpeech(started ? `朗讀完成（${label}）。如果沒聽到聲音，問題在手機音量或靜音設定。` : `瀏覽器說唸完了，但沒有真的開始（${label}）`); };
     u.onerror = (e) => {
       if (e.error === 'interrupted' || e.error === 'canceled') return;
-      alertBox(`朗讀失敗（${e.error || '未知原因'}）。請確認手機沒有開靜音，並在設定選一個日文聲音再試。`);
+      logSpeech(`朗讀失敗：${e.error || '未知原因'}（${label}）`);
+      alertBox(`朗讀失敗（${e.error || '未知原因'}）。請到「設定」看朗讀檢測。`);
     };
     currentUtterance = u;
+    logSpeech(`已送出朗讀，等待開始（${label}）`);
     speechSynthesis.speak(u);
+    // 1.5 秒內沒有開始：改用「不指定聲音」再唸一次
+    if (withVoice && jaVoice) {
+      setTimeout(() => {
+        if (started || currentUtterance !== u) return;
+        stopSpeaking();
+        const u2 = makeUtterance(text, slow, false);
+        let started2 = false;
+        u2.onstart = () => {
+          started2 = true;
+          state.settings.noVoiceObject = true; saveState();
+          logSpeech('指定聲音沒反應，已改用系統預設日文聲音朗讀');
+        };
+        u2.onend = () => { if (!started2) logSpeech('改用系統預設聲音也沒有開始朗讀'); };
+        u2.onerror = (e) => logSpeech(`改用系統預設聲音也失敗：${e.error || '未知原因'}`);
+        currentUtterance = u2;
+        speechSynthesis.speak(u2);
+        setTimeout(() => { if (!started2 && currentUtterance === u2) logSpeech('兩種方式都沒有開始朗讀（Safari 沒有回應）'); }, 2500);
+      }, 1500);
+    } else {
+      setTimeout(() => { if (!started && currentUtterance === u) logSpeech(`送出後沒有開始朗讀（${label}），Safari 沒有回應`); }, 2500);
+    }
   }
 
   // ---------- 錄音與語音辨識（辨識只當參考） ----------
@@ -487,7 +529,18 @@
         ? voices.map((v) => `<option ${jaVoice && v.name === jaVoice.name ? 'selected' : ''}>${esc(v.name)}</option>`).join('')
         : '<option>這台裝置沒有日文語音（可在系統設定加裝）</option>'}</select></label>
       <label class="setting">慢速倍率<br><select id="rate">${[0.6, 0.7, 0.8, 0.9].map((r) => `<option ${Number(rate) === r ? 'selected' : ''}>${r}</option>`).join('')}</select></label>
-      <button class="btn" data-act="test">🔊 試聽</button></div>
+      <div class="row-actions"><button class="btn" data-act="test">🔊 試聽</button>
+      <button class="btn" data-act="test-plain">🔊 用系統預設聲音試聽</button></div></div>
+      <div class="card"><h2>朗讀檢測</h2>
+      <p class="muted">按試聽後，把下面「朗讀狀態」那一行告訴 Claude，就能知道沒聲音的原因。</p>
+      <ul class="muted" style="padding-left:20px">
+        <li>網站版本：${esc(APP_VERSION)}</li>
+        <li>支援朗讀：${'speechSynthesis' in window ? '是' : '否'}</li>
+        <li>聲音總數：${'speechSynthesis' in window ? speechSynthesis.getVoices().length : 0}，日文聲音：${voices.length ? esc(voices.map((v) => v.name).join('、')) : '沒有'}</li>
+        <li>朗讀方式：${state.settings.noVoiceObject ? '系統預設聲音' : '指定聲音'}</li>
+      </ul>
+      <p><b>朗讀狀態：</b><span id="speech-status">${esc(speechLog)}</span></p>
+      <p class="muted">也請確認：iPhone 側邊的靜音開關沒有打開（看不到橘色），音量已調大，沒有連著藍牙耳機。</p></div>
       <div class="card"><h2>進度備份</h2>
       <p class="muted">進度只存在這個瀏覽器。換手機前請先匯出，再到新手機匯入。</p>
       <div class="row-actions"><button class="btn" data-act="export">匯出進度</button>
@@ -497,6 +550,7 @@
     app.onclick = (e) => {
       const t = e.target.closest('button'); if (!t) return;
       if (t.dataset.act === 'test') speak('こんにちは。今日も練習しましょう。', false);
+      if (t.dataset.act === 'test-plain') speak('こんにちは。今日も練習しましょう。', false, true);
       if (t.dataset.act === 'export') {
         const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
         const a = document.createElement('a');
