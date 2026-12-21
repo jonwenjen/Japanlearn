@@ -15,7 +15,7 @@
 ## 每次修改
 
 1. 打開網站的 `/admin`（例如 `https://jonwenjen.github.io/Japanlearn/admin/`）。
-2. 選「Sign In with Token」，貼上權杖登入。
+2. 按「**Sign In Using Access Token**」，貼上權杖登入。（不要按「Sign In with GitHub」，那個需要另外架設登入伺服器，在這裡不能用。）
 3. 點「每日課程」，選要改的那一天。
 4. 在表單裡修改句子、中文、單字或筆記，按「Save」（存檔）。
 5. 約 1–3 分鐘後，網站就會更新。
